@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Football Hub</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+    
+    <link rel="stylesheet" href="https://animate.style/animate.min.css"/>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header id="header">
+    <nav>
+        <div class="logo">FootballHub</div>
+        <ul id="menu">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#leagues">Leagues</a></li>
+            <li><a href="#store">Store</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="burger" id="burger">☰</div>
+    </nav>
+</header>
+
+<main>
+    
+    <section class="hero" id="home">
+        <div>
+            <h1 class="animate__animated animate__fadeInDown">Football Hub</h1>
+            <p>Your football world in one place</p>
+            <button class="button">Explore</button>
+        </div>
+    </section>
+
+    
+    <section id="leagues">
+        <h2>Football Leagues</h2>
+        <div class="leagues" id="leaguesContainer"></div>
+    </section>
+
+    
+    <section id="store">
+    <h2>Fan Store</h2>
+    <div class="store">
+        <article class="product">
+            <img src="images/jersey.jpg" alt="Jersey">
+            <h3>Football Jersey</h3>
+            <p>$49</p>
+            <button class="button">Add to Favorites</button>
+        </article>
+
+        <article class="product">
+            <img src="images/ball.jpg" alt="Ball">
+            <h3>Football Ball</h3>
+            <p>$29</p>
+            <button class="button">Add to Favorites</button>
+        </article>
+    </div>
+</section>
+
+    
+    <section id="contact">
+        <h2>Register</h2>
+        <form id="registerForm">
+            <input type="email" id="email" placeholder="Email">
+            
+            <div class="password-wrapper">
+                <input type="password" id="password" placeholder="Password">
+                <span id="togglePassword">👁</span>
+            </div>
+
+            <button  class="button" type="submit">Register</button>
+        </form>
+    </section>
+</main>
+
+<footer>
+    <p>© 2026 Football Hub</p>
+    <button class="button" id="scrollTop">⬆</button>
+</footer>
+
+
+<div class="cookies" id="cookies">
+    <p>This site uses cookies</p>
+    <button class="button" id="acceptCookies">Accept</button>
+</div>
+
+<script src="https://unpkg.com/scrollreveal"></script>
+<script src="script.js"></script>
+</body>
+</html>
